@@ -98,5 +98,17 @@
     "CcspDHCPMgr":{
       "allow":"NETWORK_GROUP,SYSTEM_GROUP,CAP_SYS_TTY_CONFIG,CAP_SYS_ADMIN,CAP_SYS_RAWIO,CAP_SYS_MODULE,CAP_KILL",
       "drop":""
+  },
+  "CcspXdnsSsp":{
+      "allow":"SYSTEM_GROUP,NETWORK_GROUP",
+      "drop":""
+  },
+  "snmpd":{
+      "allow":"SYSTEM_GROUP,NETWORK_GROUP,CAP_SYS_RAWIO,CAP_SYS_MODULE",
+      "drop":""
+  },
+  "syslog-ng":{
+     "allow":"SYSTEM_GROUP,CAP_SYSLOG,CAP_WAKE_ALARM,CAP_SYS_TTY_CONFIG",
+     "drop":""
   }
 }
