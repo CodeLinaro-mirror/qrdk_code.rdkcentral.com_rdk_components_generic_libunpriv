@@ -372,3 +372,11 @@ void gain_root_privilege()
   }
 }
 
+void clear_caps(cap_user *_appcaps)
+{
+  if (_appcaps->caps)
+  {
+    cap_free(_appcaps->caps);
+    _appcaps->caps = NULL;
+  }
+}

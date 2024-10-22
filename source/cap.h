@@ -79,6 +79,8 @@ void gain_root_privilege();
 void get_capabilities(const char *processname, cap_user *);
 
 void log_cap(const char * format, ...);
+
+void clear_caps(cap_user *);
 #ifdef __cplusplus
 }
 #endif
