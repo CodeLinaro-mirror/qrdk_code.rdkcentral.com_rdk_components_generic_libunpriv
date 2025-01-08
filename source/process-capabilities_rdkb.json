@@ -110,5 +110,17 @@
   "syslog-ng":{
      "allow":"SYSTEM_GROUP,CAP_SYSLOG,CAP_WAKE_ALARM,CAP_SYS_TTY_CONFIG",
      "drop":""
+  },
+  "CcspMtaAgentSsp":{
+      "allow":"NETWORK_GROUP,SYSTEM_GROUP",
+      "drop":""
+  },
+  "CcspHotspot":{
+      "allow":"NETWORK_GROUP,CAP_SYS_MODULE",
+      "drop":""
+  },
+  "aker":{
+      "allow":"",
+      "drop":""
   }
 }
