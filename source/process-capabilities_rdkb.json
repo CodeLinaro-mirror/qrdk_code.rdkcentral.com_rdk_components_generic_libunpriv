@@ -122,5 +122,13 @@
   "aker":{
       "allow":"",
       "drop":""
+  },
+  "snmp_subagent":{
+      "allow":"",
+      "drop":""
+  },
+  "notify_comp":{
+      "allow":"SYSTEM_GROUP",
+      "drop":""
   }
 }
